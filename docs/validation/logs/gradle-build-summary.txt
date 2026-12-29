@@ -1,0 +1,4 @@
+Gradle : BUILD SUCCESSFUL in 30m 6s
+105 actionable tasks: 105 executed
+SDK Kirinki: 32 tests, 0 failures, 0 errors, 0 skipped
+Intégration FUTO: 6 tests, 0 failures, 0 errors, 0 skipped

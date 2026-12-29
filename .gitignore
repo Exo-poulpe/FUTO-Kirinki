@@ -1,0 +1,29 @@
+# Gradle
+.externalNativeBuild/
+.gradle/
+.idea/
+LatinIME.iml
+build/
+local.properties
+crashreporting.properties
+keystore.properties
+key.jks
+java/res/raw/mozc.data
+.cxx
+java/src/org/futo/inputmethod/keyboard/internal/KeyboardTextsTable.java
+
+# Fork: no private/local signing material or distribution binaries
+*.jks
+*.keystore
+*.p12
+*.pfx
+*.apk
+*.aab
+*.kbin
+*.safetensors
+kirinki-global-*.zip
+/main_fr.dict
+.env
+.env.*
+*.iml
+__pycache__/

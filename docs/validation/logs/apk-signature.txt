@@ -1,0 +1,17 @@
+Verifies
+Verified using v1 scheme (JAR signing): false
+Verified using v2 scheme (APK Signature Scheme v2): true
+Verified using v3 scheme (APK Signature Scheme v3): true
+Verified using v3.1 scheme (APK Signature Scheme v3.1): false
+Verified using v4 scheme (APK Signature Scheme v4): false
+Verified for SourceStamp: false
+Number of signers: 1
+Signer #1 certificate DN: CN=FUTO Kirinki personal debug, O=Local Build, C=CH
+Signer #1 certificate SHA-256 digest: 9901237d5342d7c16d78a9f9880393844c4f0ebb1576a5ef23433be07f51ce61
+Signer #1 certificate SHA-1 digest: 9de482164b32b11f620ac9e1380f520413fac322
+Signer #1 certificate MD5 digest: 8cd4a099f020091d2c1005c869ff4009
+Signer #1 key algorithm: RSA
+Signer #1 key size (bits): 2048
+Signer #1 public key SHA-256 digest: 42f41efd880a1351fa2b7f7b98a8acd45e40ab81d1d7c7b950298f843f225911
+Signer #1 public key SHA-1 digest: dd5731f6b9e0e589a310862e30a94e144690e71d
+Signer #1 public key MD5 digest: 48f7bbf4c8313268b7836232fa35afac

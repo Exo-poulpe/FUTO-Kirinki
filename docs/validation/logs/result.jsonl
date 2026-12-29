@@ -1,0 +1,18 @@
+{
+  "wav": "speech.wav",
+  "text": "Bonjour, ceci est un test de dicter en français.",
+  "language": "fr",
+  "mode": "clean",
+  "audio_sec": 3.326,
+  "mel_ms": 22.58,
+  "encoder_ms": 10872.24,
+  "decoder_ms": 1555.02,
+  "total_ms": 12449.85,
+  "rtfx": 0.27,
+  "num_chunks": 1,
+  "mapped_mib": 132.13,
+  "scratch_mib": 28.59,
+  "peak_scratch_mib": 28.59,
+  "proc_rss_mib": 164.04,
+  "proc_dirty_mib": 29.7
+}

@@ -1,0 +1,47 @@
+{
+  "upstream": "https://github.com/futo-org/android-keyboard",
+  "commit": "0246cbe2fb2f130a5dc475c508215760044dea20",
+  "tag": "0.1.30",
+  "submodules": [
+    {
+      "path": "java/assets/futo-swipe",
+      "commit": "93931877c0083d0de7f51fad82325dcbe10421bf",
+      "url": "https://huggingface.co/futo-org/futo-swipe"
+    },
+    {
+      "path": "java/assets/layouts",
+      "commit": "fb4dad270790d980c32417b60359104bd0c32c1c",
+      "url": "https://github.com/futo-org/futo-keyboard-layouts.git"
+    },
+    {
+      "path": "java/assets/themes",
+      "commit": "4799ad5a597522d42d4cdfe34cdaf064aa0c434c",
+      "url": "https://gitlab.futo.org/keyboard/seasonal-themes.git"
+    },
+    {
+      "path": "java/res-large",
+      "commit": "d87d9dbdf3966bbe18413be375dab2f6c7bbdfdd",
+      "url": "https://gitlab.futo.org/keyboard/keyboard-large-resources.git"
+    },
+    {
+      "path": "libs",
+      "commit": "be4362cf82022e613cd34ff95d579c8502eaad8e",
+      "url": "https://gitlab.futo.org/keyboard/android-libs.git"
+    },
+    {
+      "path": "translations",
+      "commit": "8cd47ae043e8d9fe23878ac7e473f4817b9e2681",
+      "url": "https://gitlab.futo.org/keyboard/keyboard-translations-public.git"
+    },
+    {
+      "path": "voiceinput-shared/src/main/ml",
+      "commit": "7692bc6096c51c44beba716a3c429ff09dbfffd9",
+      "url": "https://gitlab.futo.org/keyboard/voice-input-models.git"
+    }
+  ],
+  "upstream_public_debug_keystore": {
+    "path": "java/shared.keystore",
+    "url": "https://raw.githubusercontent.com/futo-org/android-keyboard/0246cbe2fb2f130a5dc475c508215760044dea20/java/shared.keystore",
+    "sha256": "06c51b0e72750bef22a9f749e6f8fb66a0e7931ec56f591170f210defa97fcf9"
+  }
+}

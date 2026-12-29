@@ -1,0 +1,26 @@
+JUnit version 4.13.2
+......................................PASS verified ZIP import
+PASS verified raw KBIN import / replacement
+PASS invalid archive/hash preserves earlier model
+PASS raw checksum mismatch
+PASS unsupported Safetensors/Whisper or arbitrary bytes
+PASS empty input
+PASS truncated ZIP
+PASS oversize input bounded
+PASS wrong ZIP entry rejected
+PASS ZIP traversal rejected
+PASS extra ZIP file rejected
+PASS missing ZIP model
+PASS wrong model family rejected
+PASS inner checksum rejected even with matching outer hash
+PASS extracted model digest must match independently pinned digest
+PASS expanded ZIP capped
+PASS I/O interruption preserves last valid model
+PASS production pin rejects all synthetic fixtures
+PASS first failed import leaves no installed file
+PASS: 19 installer tests (synthetic fixtures)
+
+Time: 1.123
+
+OK (38 tests)
+

@@ -1,0 +1,10 @@
+lib/arm64-v8a/libandroidx.graphics.path.so: ELF64 AArch64; min PT_LOAD alignment 16384 bytes
+lib/arm64-v8a/libc++_shared.so: ELF64 AArch64; min PT_LOAD alignment 16384 bytes
+lib/arm64-v8a/libdatastore_shared_counter.so: ELF64 AArch64; min PT_LOAD alignment 16384 bytes
+lib/arm64-v8a/libjni_latinime.so: ELF64 AArch64; min PT_LOAD alignment 16384 bytes
+lib/arm64-v8a/libkirinki_jni.so: ELF64 AArch64; min PT_LOAD alignment 16384 bytes
+lib/arm64-v8a/libmozc.so: ELF64 AArch64; min PT_LOAD alignment 16384 bytes
+lib/arm64-v8a/librime-jni.so: ELF64 AArch64; min PT_LOAD alignment 16384 bytes
+lib/arm64-v8a/libswipe_jni.so: ELF64 AArch64; min PT_LOAD alignment 16384 bytes
+lib/arm64-v8a/libvad_jni.so: ELF64 AArch64; min PT_LOAD alignment 16384 bytes
+PASS: model weights absent, ARM64-only, both native runtimes and Kirinki backend/importer DEX included.

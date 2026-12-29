@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="kirinki_app_name">FUTO Keyboard – Kirinki (modified)</string>
+    <string name="kirinki_model_title">Kirinki-Global</string>
+    <string name="kirinki_installed">Verified offline voice model installed.</string>
+    <string name="kirinki_model_missing">Kirinki-Global is not installed. Tap to import the official model in Voice Input settings.</string>
+    <string name="kirinki_import_instructions">Select kirinki-global-v1.zip or kirinki-global-v1.kbin from the portable folder on FeanorLabs/Kirinki-Global. Safetensors and Whisper files are not supported. The selected model is verified and stored locally.</string>
+    <string name="kirinki_import">Select local model</string>
+    <string name="kirinki_replace">Replace local model</string>
+    <string name="kirinki_verifying">Copying and verifying the model…</string>
+    <string name="kirinki_import_error">Import failed. Select the original portable Kirinki-Global v1 ZIP or KBIN and make sure there is enough available storage. Any previously installed model is retained.</string>
+    <string name="kirinki_clean_mode">Clean dictation</string>
+    <string name="kirinki_clean_mode_desc">Remove fillers and stutters locally. When disabled, transcribe verbatim. Personal vocabulary and Whisper symbol suppression are not supported by Kirinki.</string>
+    <string name="kirinki_language_unsupported">Not supported by Kirinki</string>
+</resources>

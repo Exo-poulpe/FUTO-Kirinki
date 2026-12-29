@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="kirinki_app_name">FUTO Keyboard – Kirinki (modifié)</string>
+    <string name="kirinki_model_title">Kirinki-Global</string>
+    <string name="kirinki_installed">Modèle vocal hors ligne vérifié et installé.</string>
+    <string name="kirinki_model_missing">Kirinki-Global est absent. Touchez pour importer le modèle officiel dans les paramètres de saisie vocale.</string>
+    <string name="kirinki_import_instructions">Sélectionnez kirinki-global-v1.zip ou kirinki-global-v1.kbin depuis le dossier portable de FeanorLabs/Kirinki-Global. Les fichiers Safetensors et Whisper ne sont pas compatibles. Le modèle est vérifié et stocké localement.</string>
+    <string name="kirinki_import">Sélectionner le modèle local</string>
+    <string name="kirinki_replace">Remplacer le modèle local</string>
+    <string name="kirinki_verifying">Copie et vérification du modèle…</string>
+    <string name="kirinki_import_error">Échec de l’importation. Sélectionnez le ZIP ou KBIN portable original de Kirinki-Global v1 et vérifiez l’espace disponible. Tout modèle précédemment installé est conservé.</string>
+    <string name="kirinki_clean_mode">Dictée nettoyée</string>
+    <string name="kirinki_clean_mode_desc">Supprime les hésitations et les répétitions localement. Désactivez pour obtenir une transcription fidèle. Le dictionnaire vocal personnel et le filtrage des symboles Whisper ne sont pas pris en charge par Kirinki.</string>
+    <string name="kirinki_language_unsupported">Non pris en charge par Kirinki</string>
+</resources>

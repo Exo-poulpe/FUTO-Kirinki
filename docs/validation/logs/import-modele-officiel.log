@@ -1,0 +1,4 @@
+PASS real ZIP import: 138551104 bytes
+PASS real KBIN import: 138551104 bytes
+PASS corrupt input rejected: INVALID_MODEL_DIGEST
+PASS previous valid real model preserved

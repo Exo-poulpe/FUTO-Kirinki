@@ -1,0 +1,1 @@
+d5fa1be1568822fd1ca5da4d6638e5fb6731c922ec51ab5585c1a5739182f555  FUTO-Kirinki-0.1.30-arm64-debug.apk

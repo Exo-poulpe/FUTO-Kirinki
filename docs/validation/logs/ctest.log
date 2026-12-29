@@ -1,0 +1,10 @@
+Internal ctest changing into directory: <original-build-directory>/host-native
+Test project <original-build-directory>/host-native
+    Start 1: test_kernels
+1/2 Test #1: test_kernels .....................   Passed    0.28 sec
+    Start 2: test_models
+2/2 Test #2: test_models ......................   Passed    0.10 sec
+
+100% tests passed, 0 tests failed out of 2
+
+Total Test time (real) =   0.38 sec
